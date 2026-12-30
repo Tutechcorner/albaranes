@@ -1,0 +1,10 @@
+{
+  "name": "Albaranes TechCorner",
+  "short_name": "Albaranes",
+  "start_url": "./?abrir",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#2b3170",
+  "icons": [{ "src": "icono.png", "sizes": "512x512", "type": "image/png" }]
+}
